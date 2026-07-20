@@ -47,7 +47,7 @@ export default function WeatherApp(){
         <form onSubmit={handleSubmit}>
             <h1>Search weather of any city.</h1>
             <TextField name="form" value={form} id="outlined" label="City Name*" variant="outlined" onChange={handleCityForm}/> <br /> <br />
-            <Button type="submit" variant="contained">Contained</Button> <br /> <br /> <br />
+            <Button type="submit" variant="contained">Submit</Button> <br /> <br /> <br />
         
             {
                 weather && (
