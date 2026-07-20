@@ -1,0 +1,32 @@
+h1{
+    color: black;
+}
+
+h2{
+    color: black;
+}
+
+#card{
+    background-color: beige;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding: 16px 0;
+  color: #666;
+  font-size: 14px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #f8f9fa;
+}
+
+#FontAwesomeIconi{
+   color: rebeccapurple;
+   margin-right: 4px;
+}
+#FontAwesomeIconl{
+   color: rebeccapurple;
+}
