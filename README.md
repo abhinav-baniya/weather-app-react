@@ -1,16 +1,89 @@
-# React + Vite
+# 🌦️ React Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive weather application built with React, Vite, and Material UI. Search for any city to get real-time weather information powered by the OpenWeather API.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Coming Soon
 
-## React Compiler
+## 📸 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+(Add a screenshot of your application here)
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🔍 Search weather by city name
+- 🌡️ Real-time temperature
+- ☁️ Weather condition
+- 💧 Humidity
+- 🌬️ Wind speed
+- ⚠️ Error handling for invalid city names
+- 📱 Responsive design
+- 🎨 Modern UI built with Material UI
+
+## 🛠️ Technologies Used
+
+- React
+- Vite
+- Material UI
+- OpenWeather API
+- Font Awesome
+- JavaScript
+- CSS
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/abhinav-baniya/weather-app-react.git
+```
+
+Go to the project directory:
+
+```bash
+cd weather-app-react
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+## 🔑 Environment Variables
+
+Create a `.env` file and add:
+
+```env
+VITE_WEATHER_API_KEY=YOUR_API_KEY
+```
+
+## 📁 Project Structure
+
+```text
+src/
+├── assets/
+├── App.jsx
+├── WeatherApp.jsx
+├── WeatherApp.css
+├── App.css
+└── main.jsx
+```
+
+## 👨‍💻 Author
+
+**Abhinav Maddheshiya**
+
+- GitHub: https://github.com/abhinav-baniya
+- LinkedIn: https://www.linkedin.com/in/abhinavbaniya/
+
+## 📄 License
+
+This project is open source and available under the MIT License.
